@@ -44,7 +44,7 @@ A model is only finished when someone who isn't me can use it, so I like working
 
 ## Toolbox
 
-| | |
+| Area | What I use |
 |---|---|
 | **ML & vision** | Python · PyTorch · TensorFlow · OpenCV · MediaPipe · NumPy · Pandas |
 | **Web & APIs** | TypeScript · JavaScript · React · Next.js · Tailwind CSS · FastAPI · Node.js |
