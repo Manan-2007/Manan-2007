@@ -1,12 +1,58 @@
-# Hi, I'm Manan Kochhar
-**A passionate AI/ML Engineer**
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Manan Kochhar. AI and ML, Chitkara University. Code, create, iterate." />
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manan-kochhar-b57a56211) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kochharmanan20@gmail.com) 
+<p align="center">
+  <a href="https://manan-portfolio-03.vercel.app"><img src="https://img.shields.io/badge/Portfolio-e5383b?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/manan-kochhar-b57a56211"><img src="https://img.shields.io/badge/LinkedIn-0b0b0d?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Manan-2007/"><img src="https://img.shields.io/badge/LeetCode-0b0b0d?style=for-the-badge&logo=leetcode&logoColor=e5383b" alt="LeetCode" /></a>
+  <a href="mailto:kochharmanan20@gmail.com"><img src="https://img.shields.io/badge/Email-0b0b0d?style=for-the-badge&logo=gmail&logoColor=e5383b" alt="Email" /></a>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
+I'm a Computer Science undergraduate specialising in AI and ML at Chitkara University, and a member of the research team at Evolve AI.
 
+A model is only finished when someone who isn't me can use it, so I like working across the whole pipeline: data, training and evaluation, then the API and the interface.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## Featured
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Manan-2007/Parlance"><img src="https://raw.githubusercontent.com/Manan-2007/Parlance/main/docs/readme/screens/speech.png" width="100%" alt="Parlance: a 3D signer translating speech into Indian Sign Language" /></a>
+      <h3><a href="https://github.com/Manan-2007/Parlance">Parlance</a></h3>
+      <p>Two-way Indian Sign Language interpreter and learning app, built with team APX_GP, which I lead.</p>
+      <p><code>JavaScript</code> <code>three.js</code> <code>MediaPipe</code> <code>FastAPI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Manan-2007/Muse._v2"><img src="https://raw.githubusercontent.com/Manan-2007/Muse._v2/main/docs/screenshots/player.png" width="100%" alt="Muse: a record player with a spinning vinyl and tonearm" /></a>
+      <h3><a href="https://github.com/Manan-2007/Muse._v2">Muse v2</a></h3>
+      <p>Music app with an interactive turntable and synced listening rooms. <a href="https://muse-music-v2.vercel.app"><b>Live demo →</b></a></p>
+      <p><code>TypeScript</code> <code>React</code> <code>Socket.IO</code></p>
+    </td>
+  </tr>
+</table>
+
+## More projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**Voice Emotion Detection**](https://github.com/Manan-2007/voice-emotion-detection) | Real-time emotion recognition from tone of voice, using an ensemble of speech models | Python, TensorFlow, FastAPI |
+| [**Dhan Drishti**](https://github.com/Manan-2007/Dhan_Drishti) | Private, self-hosted tracker that brings investments from different brokers into one ledger | TypeScript, React, Fastify |
+| [**Virtual Keyboard & Air Mouse**](https://github.com/Manan-2007/virtual-keyboard-mouse) | Type and control the cursor hands-free using a webcam | Python, OpenCV, MediaPipe |
+| [**DIBZ**](https://github.com/Manan-2007/DIBZ) · [live](https://dibz-v1.vercel.app) | Splits a restaurant bill from a photo of the receipt, by what each person ordered | Next.js, TypeScript, Gemini |
+| [**Synora**](https://github.com/Manan-2007/Synora) · [live](https://synora-v1.vercel.app) | Student workspace for tasks and coursework | React, Express |
+
+## Toolbox
+
+| | |
+|---|---|
+| **ML & vision** | Python · PyTorch · TensorFlow · OpenCV · MediaPipe · NumPy · Pandas |
+| **Web & APIs** | TypeScript · JavaScript · React · Next.js · Tailwind CSS · FastAPI · Node.js |
+| **Data & tooling** | SQL · SQLite · Docker · Azure · GitHub Actions |
+| **Design** | Figma · Photoshop · Lightroom |
+
+## Milestones
+
+- 🏆 **First Place, Think2Build**, IE(I) CSE Student Chapter, Chitkara University, 2026 ([certificate](https://verification.givemycertificate.com/v/c54b78e3-0da9-405b-a9e1-5746595429b5))
+- **Finalist**, Code2Chill capstone showcase, with Synora
+- **Microsoft certified** in Azure AI Fundamentals and Azure Data Fundamentals
